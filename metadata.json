@@ -1,0 +1,7 @@
+{
+  "name": "VisaPro Premium - Finnish Immigration Consultancy",
+  "description": "A high-end, modern immigration consultancy platform specialized in Finnish residence permits for students, professionals, and families.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
